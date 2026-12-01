@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* В этом файле уже написаны некоторые базовые стили, которые сбрасывают или преобразуют дефольное браузерное поведение.
 Здесь же лежит утилитарный класс visually-hidden на случай, если нужно скрыть какой-то элемент, но оставить доступным для скринридера.
 Вы можете изменять этот файл или дополнять. Но скорее всего, вам это не потребуется. */
@@ -9,6 +10,21 @@
 }
 
 body {
+=======
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-inline-size: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-inline-size: 320px;
+>>>>>>> 85b5713 (Initial commit)
   margin: 0;
 }
 
@@ -26,6 +42,7 @@ li {
   padding: 0;
 }
 
+<<<<<<< HEAD
 a {
   color: inherit;
 }
@@ -37,11 +54,41 @@ input {
   font-size: inherit;
 }
 
+=======
+>>>>>>> 85b5713 (Initial commit)
 ul,
 ol {
   list-style: none;
 }
 
+<<<<<<< HEAD
+=======
+button,
+input,
+textarea,
+select {
+  color: currentColor;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img,
+svg {
+  display: block;
+}
+
+img {
+  max-inline-size: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+>>>>>>> 85b5713 (Initial commit)
 .visually-hidden {
   position: absolute;
   inline-size: 1px;

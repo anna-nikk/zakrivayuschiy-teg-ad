@@ -1,1 +1,55 @@
+<<<<<<< HEAD
 /* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+=======
+:root {
+  --main-font-family: Inter, Arial, sans-serif;
+  --accent-font-family: PressStart2P, monospace;
+  --main-font-weight: 400;
+  --card-title-font-weight: 700;
+  --card-text-font-weight: 400;
+
+  --page-background-color: #e7e7e7;
+  --grid-color: #d3d3d3;
+  --page-background-image:
+    repeating-linear-gradient(
+      90deg,
+      var(--grid-color) 0 2px,
+      transparent 2px 4px
+    ),
+    repeating-linear-gradient(
+      180deg,
+      var(--grid-color) 0 2px,
+      transparent 2px 4px
+    ),
+    linear-gradient(180deg, #e7e7e7 0.01%, #1a1a1a 100%);
+
+  --surface-color: #fff;
+  --text-color: #000;
+  --accent-color: #000;
+  --border-color: #000;
+  --button-text-color: #fff;
+  --text-stroke-color: #fff;
+  --contour-color: #000;
+  --animation-fill-color: #f00;
+
+  --content-width: clamp(320px, calc(100% - 40px), 700px);
+  --card-padding: clamp(16px, 3.5vw, 25px);
+  --section-gap: 40px;
+  --card-heading-size: clamp(18px, 2.4vw, 22px);
+  --header-title-size: clamp(28px, 5vw, 48px);
+  --label-size: clamp(10px, 1.5vw, 14px);
+  --body-font-size: 16px;
+  --button-font-size: 10px;
+}
+
+@media (width <= 375px) {
+  :root {
+    --content-width: 100%;
+    --card-padding: 20px;
+    --section-gap: 32px;
+    --header-title-size: clamp(26px, 8vw, 36px);
+    --body-font-size: 14px;
+    --button-font-size: 9px;
+  }
+}
+>>>>>>> 85b5713 (Initial commit)
