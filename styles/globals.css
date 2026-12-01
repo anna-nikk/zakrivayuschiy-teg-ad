@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 *,
 *::before,
 *::after {
@@ -11,6 +12,19 @@ html {
 
 body {
   min-inline-size: 320px;
+=======
+/* В этом файле уже написаны некоторые базовые стили, которые сбрасывают или преобразуют дефольное браузерное поведение.
+Здесь же лежит утилитарный класс visually-hidden на случай, если нужно скрыть какой-то элемент, но оставить доступным для скринридера.
+Вы можете изменять этот файл или дополнять. Но скорее всего, вам это не потребуется. */
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+body {
+>>>>>>> c78367af524da78b2cd6481b0bcde466d60eea48
   margin: 0;
 }
 
@@ -28,6 +42,7 @@ li {
   padding: 0;
 }
 
+<<<<<<< HEAD
 ul,
 ol {
   list-style: none;
@@ -56,6 +71,22 @@ img {
 
 a {
   color: inherit;
+=======
+a {
+  color: inherit;
+}
+
+button,
+input {
+  color: currentColor;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+>>>>>>> c78367af524da78b2cd6481b0bcde466d60eea48
 }
 
 .visually-hidden {
