@@ -1,4 +1,116 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+/* The contour changes faster than the inner heart. */
+.like-icon .contour {
+  fill: var(--contour-color);
+  transition: fill 0.1s linear;
+}
+
+.like-icon .main-body {
+  fill: transparent;
+  transition: fill 0.3s linear;
+}
+
+.like-icon .core {
+  fill: transparent;
+  transition: fill 0.3s linear 0.03s;
+}
+
+.like-icon .sparks {
+  opacity: 0;
+}
+
+/* Hover: first the core, then the main body. */
+.like-icon:hover .core {
+  fill: var(--animation-fill-color);
+  transition-delay: 0s;
+}
+
+.like-icon:hover .main-body {
+  fill: var(--animation-fill-color);
+  transition-delay: 0.05s;
+}
+
+/* Pressing the button fills the inner heart without changing its contour. */
+.like-icon:active .core,
+.like-icon:active .main-body {
+  fill: var(--animation-fill-color);
+}
+
+.like-icon:active .core {
+  transition-delay: 0s;
+}
+
+.like-icon:active .main-body {
+  transition-delay: 0.05s;
+}
+
+/* A click adds .is-liked through scripts/like.js. */
+.like-icon.is-liked .core {
+  fill: var(--animation-fill-color);
+  transition-delay: 0s;
+}
+
+.like-icon.is-liked .main-body {
+  fill: var(--animation-fill-color);
+  transition-delay: 0.05s;
+}
+
+.like-icon.is-liked .contour {
+  fill: var(--animation-fill-color);
+  transition: fill 0.3s linear 0.06s;
+}
+
+.like-icon.is-liked .heart {
+  transform-origin: center;
+  animation: heart-scale 0.3s ease-in 0.1s 1 both;
+}
+
+.like-icon.is-liked .sparks {
+  animation: sparks 0.3s ease-in 0.3s 1 both;
+}
+
+@keyframes heart-scale {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.25);
+  }
+}
+
+@keyframes sparks {
+  0%,
+  100% {
+    opacity: 0;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
+}
+
+.like-icon .heart {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+=======
+>>>>>>> 64e9a8916e5d0ed0b6eaa1f6426ea664a40ea47e
 /* Опишите в этом файле все keyframes для проекта и стили анимаций иконки Like.
 
 Будьте внимательны! Для корректной работы скриптов на этом сайте нужно, чтобы в HTML некоторые классы были названы особым образом:
@@ -10,6 +122,7 @@
 ✦ button__text — для обозначения текстового элемента внутри кнопки
 
 */
+<<<<<<< HEAD
 =======
 /* The contour changes faster than the inner heart. */
 .like-icon .contour {
@@ -120,3 +233,6 @@
   transform-origin: center;
 }
 >>>>>>> 85b5713 (Initial commit)
+=======
+>>>>>>> c78367af524da78b2cd6481b0bcde466d60eea48
+>>>>>>> 64e9a8916e5d0ed0b6eaa1f6426ea664a40ea47e

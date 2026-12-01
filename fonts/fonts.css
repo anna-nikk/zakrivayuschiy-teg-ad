@@ -1,6 +1,9 @@
 /* В этом файле вы импортируете все шрифты для сайта. Один из них вариативный и требует особенной настройки */
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 64e9a8916e5d0ed0b6eaa1f6426ea664a40ea47e
 @font-face {
   font-family: Inter;
   src:
@@ -18,4 +21,9 @@
   font-weight: 400;
   font-display: swap;
 }
+<<<<<<< HEAD
 >>>>>>> 85b5713 (Initial commit)
+=======
+=======
+>>>>>>> c78367af524da78b2cd6481b0bcde466d60eea48
+>>>>>>> 64e9a8916e5d0ed0b6eaa1f6426ea664a40ea47e
